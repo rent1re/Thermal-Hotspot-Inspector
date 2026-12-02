@@ -87,7 +87,7 @@ The dashboard shows four summary cards, a board-shaped temperature map with the 
 
 ## Testing and Results
 
-The existing engine suite and new hotspot tests were run with Vitest. The latest run reported **7 test files passed and 44 tests passed**. The production TypeScript/Vite build succeeded. Oxlint was run; after the final cleanup, run it once more to confirm there are no warnings.
+The existing engine suite and new hotspot tests were run with Vitest. The latest run reported **7 test files passed and 44 tests passed**. The production TypeScript/Vite build succeeded. Oxlint also completed without warnings after the final cleanup.
 
 Test coverage includes grid dimensions and indexing, valid material values and diffusivity, source power conservation and clipping, analytical Gaussian heat spreading, lumped cooling, convection and radiation, edge losses, energy balance, stability limits, symmetry, and hotspot connectivity, area, threshold inclusion, severity, and invalid input. These tests verify numerical behaviour against expected relations. They are not experimental measurements of a physical board.
 
