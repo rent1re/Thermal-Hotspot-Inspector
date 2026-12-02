@@ -8,7 +8,7 @@ This checklist reflects the repository as inspected on 2026-12-02. The earlier t
 | Phase 4 — hotspot detection | Done | `src/engine/hotspots.ts`; dynamic UI threshold and region details; 3 added hotspot tests. |
 | Phase 5 — testing and validation | Done | `npm.cmd test`: 7 files, 44 tests pass. Includes analytical heat spreading/cooling, source energy, material diffusivity, energy balance, and stability. |
 | Working dashboard | Done | Live heat map, chart, controls, hotspot panel, board illustration, and in-page first-run guide in `src/App.tsx`. Browser confirmed a detected region at 47.5 model seconds. |
-| Phase 6 — coursework report | Mostly done | Report contains requested sections, equations, architecture, test results, limitations, references, and a browser-run example. **A screenshot image still needs to be added manually**; browser URL policy blocked exporting it into `docs/`. |
+| Phase 6 — coursework report | Done | Requested sections, formulas, architecture, test results, limitations, references, browser-run example, and three screenshots from the running application are included. |
 | Phase 7 — defense preparation | Done | `docs/DEFENSE_PREPARATION.md` has a short speech and teacher Q&A; `docs/PRESENTATION_OUTLINE.md` has a nine-slide outline. The speech explains why the board drawing is illustrative. |
 | Final lint/build recheck | Done | Latest `npm.cmd run lint`, `npm.cmd run build`, and `npm.cmd test` passed; build retains a >500 kB JS chunk warning due to Recharts. |
 
@@ -22,5 +22,5 @@ This checklist reflects the repository as inspected on 2026-12-02. The earlier t
 - [x] Discrete energy balance
 - [x] FTCS stability and unstable-step behaviour
 - [x] Hotspot connectivity, area, threshold, severity, and invalid input
-- [x] Save a screenshot of the running application under `docs/screenshots/` and embed it in the report. 
+- [x] Save three screenshots of the running application under `docs/screenshots/` and embed them in the report.
 - [x] Confirm final lint output after last cleanup

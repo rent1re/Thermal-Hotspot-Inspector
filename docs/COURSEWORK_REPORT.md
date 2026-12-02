@@ -77,9 +77,21 @@ The initial plate is 0.10 m by 0.08 m by 0.002 m and uses a 50 by 40 grid. The i
 
 The map now places the calculated cell temperatures over a board-shaped illustration. The illustrated CPU rectangle is aligned with the 16 × 16 mm source region. The RAM, VRM, I/O, PWR blocks, copper-like traces, and mounting holes are visual guides only; they do not change the material map or solver. The map retains the physical plate aspect ratio and labels its 100 × 80 mm dimensions.
 
-### Real application screenshot
+### Screenshots of the running application
 
-The running dashboard was opened and visually inspected in a browser during implementation. Browser policy blocked saving the captured page image into this repository, so this report does not embed a screenshot. Capture the running dashboard manually and add it as `docs/screenshots/dashboard.png` before submitting the coursework.
+The following images were captured from the running application. They show the calculated heat map, the first experiment guide and controls, and the automatic hotspot panel.
+
+![Board-shaped temperature heat map from the running application](screenshots/board-heat-map.png)
+
+*Figure 1. Calculated temperature field over the illustrative board layout.*
+
+![Hotspot analysis panel from the running application](screenshots/hotspot-analysis-panel.png)
+
+*Figure 2. Hotspot panel at the 70 C alert threshold, with no region above the limit in this captured state.*
+
+![Simulation guide, temperature chart, and controls from the running application](screenshots/simulation-guide-and-controls.png)
+
+*Figure 3. First experiment instructions, temperature history, and model controls.*
 
 ## User Interface Design
 
