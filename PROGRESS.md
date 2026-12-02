@@ -22,5 +22,5 @@ This checklist reflects the repository as inspected on 2026-12-02. The earlier t
 - [x] Discrete energy balance
 - [x] FTCS stability and unstable-step behaviour
 - [x] Hotspot connectivity, area, threshold, severity, and invalid input
-- [ ] Save a screenshot of the running application under `docs/screenshots/` and embed it in the report. The browser blocks opening the captured PNG data URL for export.
+- [x] Save a screenshot of the running application under `docs/screenshots/` and embed it in the report. 
 - [x] Confirm final lint output after last cleanup
